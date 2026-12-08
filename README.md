@@ -250,31 +250,44 @@ The project focuses on analysing the following business performance metrics:
 
 ## 📸 Project Preview
 
-### 1. Project Dataset Overview
+### 1. Project Dataset Overview (Business Problem)
 
 The dataset contains the business information used for analysis and dashboard development.
 
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/1BusinessProblem.png)
 ![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/3Data.png)
 
 ### 2. Data Cleaning & Transformation
 
-![Retail Business Data Cleaning and Transformation](img/DataCleaning.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/4MakingData.png)
 
-### 3. Exploratory Data Analysis
+### 3. Data Acquition
 
-![Retail Business Exploratory Data Analysis](img/EDA.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/5DataAcquition.png)
 
-### 4. Product Category Performance Analysis
+### 4. Data Understanding
 
-![Retail Product Category Performance Analysis](img/CategoryAnalysis.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/6DataUnderstanding.png)
 
-### 5. City-wise Sales & Profitability Analysis
+### 5. Data Dictionary
 
-![Retail City-wise Performance Analysis](img/CityAnalysis.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/7DataDictionary.png)
 
-### 6. Observation, Insight & Recommendation
+### 6. Exploratory Data Analysis
 
-![Retail Business Insights and Recommendations](img/Insights.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/8EDAa.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/8EDAb.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/8EDAc.png)
+
+### 7. Hypothesis Testing
+
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/9HypothesisTestinga.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/9HypothesisTestingb.png)
+
+### 8. Observation, Insight & Recommendation or FINAL REPORT
+
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/10FinalReporta.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/10FinalReportb.png)
 
 ---
 
@@ -284,7 +297,7 @@ The dataset contains the business information used for analysis and dashboard de
 
 The dashboard presents important business performance indicators and analytical visualizations in a structured format to help management understand sales performance and profitability.
 
-![Retail Business Performance and Profitability Dashboard](img/Dashboard.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/2Dashboard.png)
 
 ---
 
