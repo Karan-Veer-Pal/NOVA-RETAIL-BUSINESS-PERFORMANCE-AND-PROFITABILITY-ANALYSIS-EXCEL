@@ -1,0 +1,2 @@
+# -NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL
+A professional Retail Business Performance &amp; Profitability Analysis Dashboard developed using Microsoft Excel to analyse sales performance, evaluate product category profitability, compare city-wise business performance, examine discount patterns, and generate meaningful business insights through data analysis and visualization.
