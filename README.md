@@ -297,7 +297,7 @@ The dataset contains the business information used for analysis and dashboard de
 
 The dashboard presents important business performance indicators and analytical visualizations in a structured format to help management understand sales performance and profitability.
 
-![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/2Dashboard.png)
+![NOVA-RETAIL-BUSINESS-PERFORMANCE-AND-PROFITABILITY-ANALYSIS-EXCEL](img/2DashBoard.png)
 
 ---
 
